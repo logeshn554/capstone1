@@ -1,0 +1,104 @@
+.app-shell {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  min-height: 100%;
+}
+
+.chat-area {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  max-height: 100vh;
+  padding: 16px;
+  gap: 12px;
+}
+
+.chat-window {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  overflow-y: auto;
+  background: rgba(8, 8, 8, 0.92);
+}
+
+.chat-window.empty {
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.message-bubble {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  margin-bottom: 12px;
+  max-width: 80%;
+}
+
+.message-bubble.user {
+  margin-left: auto;
+  background: var(--chat-user);
+}
+
+.message-bubble.bot {
+  margin-right: auto;
+  background: var(--chat-bot);
+}
+
+.message-bubble p {
+  margin: 0 0 6px;
+  white-space: pre-wrap;
+}
+
+.message-bubble time {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.typing-indicator {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.chat-input-bar {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.chat-input-bar textarea {
+  min-height: 58px;
+  resize: vertical;
+  background: #090909;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+}
+
+.chat-input-bar button,
+.upload-button {
+  border: 1px solid var(--border);
+  background: #101010;
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.upload-button input {
+  display: none;
+}
+
+.error-banner {
+  border: 1px solid #833;
+  background: #2a1010;
+  border-radius: var(--radius);
+  padding: 10px;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+}

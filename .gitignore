@@ -1,0 +1,72 @@
+# Sensitive files and folders
+.env
+backend/.env
+backend/faiss_storage/
+frontend/.env
+section3-2.pdf
+
+# Node modules
+frontend/node_modules/
+
+# Python cache
+backend/__pycache__/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Qdrant local storage
+backend/qdrant_storage/
+# Additional sensitive and local files
+backend/faiss_storage/
+backend/models/
+backend/debug_pdf.py
+backend/load_section_pdf.py
+backend/start_server.py
+frontend/package-lock.json
+backend/requirements.txt
+frontend/.env
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
